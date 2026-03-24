@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gamerr-backend"
+version = "0.1.0"
+description = "ROM cataloging backend for Gamerr"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.116.0",
+  "pillow>=11.2.1",
+  "pystray>=0.19.5",
+  "uvicorn[standard]>=0.35.0",
+  "sqlalchemy>=2.0.38",
+  "pydantic>=2.11.0",
+  "pydantic-settings>=2.8.0",
+  "pyyaml>=6.0.2",
+  "py7zr>=0.22.0",
+]
+
+[project.scripts]
+gamerr = "app.runner:main"
+gamerr-init = "app.service_tools:initialize_runtime_layout"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.5",
+  "httpx>=0.28.1",
+  "pyinstaller>=6.15.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]

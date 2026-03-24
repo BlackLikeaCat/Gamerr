@@ -1,0 +1,56 @@
+app:
+  name: Gamerr
+  host: 0.0.0.0
+  port: 8080
+  log_level: INFO
+  database_url: sqlite:///./gamerr.db
+
+library:
+  roots:
+    - name: Nintendo
+      path: ./sample-library/nintendo
+      console: null
+    - name: Sega
+      path: ./sample-library/sega
+      console: null
+  consoles:
+    nes:
+      name: Nintendo Entertainment System
+      aliases: ["nes", "nintendo entertainment system"]
+      extensions: [".nes", ".zip", ".7z"]
+      folder_names: ["nes", "nintendo entertainment system"]
+    snes:
+      name: Super Nintendo Entertainment System
+      aliases: ["snes", "super nintendo", "super nintendo entertainment system"]
+      extensions: [".smc", ".sfc", ".zip", ".7z"]
+      folder_names: ["snes", "super nintendo", "super nintendo entertainment system"]
+    genesis:
+      name: Sega Genesis
+      aliases: ["genesis", "megadrive", "mega drive", "sega genesis"]
+      extensions: [".gen", ".md", ".bin", ".zip", ".7z"]
+      folder_names: ["genesis", "mega drive", "megadrive", "sega genesis"]
+
+preferences:
+  preferred_regions: ["USA", "World", "Europe", "Japan"]
+  preferred_languages: ["en"]
+
+providers:
+  igdb:
+    enabled: false
+    client_id: null
+    client_secret: null
+  screenscraper:
+    enabled: false
+    username: null
+    password: null
+  thegamesdb:
+    enabled: false
+    api_key: null
+  mobygames:
+    enabled: false
+    api_key: null
+
+downloads:
+  enabled: false
+  clients: []
+  indexers: []

@@ -1,0 +1,17 @@
+<service>
+  <id>Gamerr</id>
+  <name>Gamerr</name>
+  <description>Gamerr ROM cataloging service</description>
+  <executable>%BASE%\Gamerr.exe</executable>
+  <arguments></arguments>
+  <workingdirectory>%BASE%</workingdirectory>
+  <startmode>Automatic</startmode>
+  <stoptimeout>15 sec</stoptimeout>
+  <onfailure action="restart" delay="10 sec" />
+  <log mode="roll-by-size">
+    <sizeThreshold>1048576</sizeThreshold>
+    <keepFiles>5</keepFiles>
+  </log>
+  <env name="GAMERR_DATA_DIR" value="%ProgramData%\Gamerr" />
+  <env name="GAMERR_CONFIG_PATH" value="%ProgramData%\Gamerr\config.yaml" />
+</service>

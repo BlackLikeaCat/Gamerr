@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.venv/
+venv/
+env/
+
+# Python packaging
+*.egg-info/
+pip-wheel-metadata/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Build artifacts
+build/
+dist/
+installer/windows/dist/
+
+# Windows installer dependencies
+installer/windows/bin/*.exe
+!installer/windows/bin/.gitkeep
+
+# Local data and logs
+.gamerr-data/
+*.db
+*.log
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
